@@ -1,6 +1,6 @@
 cask "shepherd" do
-  version "0.1.7"
-  sha256 "ca1b01506ee9f045d44c54d3f5823223c39200b2c15caa248bb4b18414069e02"
+  version "0.1.8"
+  sha256 "bf3686363483409950baab8848628695d9518ff751bd35276c42baa6c521d20f"
 
   url "https://github.com/oronbz/shepherd/releases/download/v#{version}/Shepherd.zip"
   name "Shepherd"
