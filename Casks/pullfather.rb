@@ -1,6 +1,6 @@
 cask "pullfather" do
-  version "0.15.0"
-  sha256 "0bd315ffa010497192c41d98e3096dceec74db4b667c55f9e25f658c8996dfad"
+  version "0.15.1"
+  sha256 "fe7917a0ca62314d5a3ed66e83c3dedc23f39a5f5f07ff4b1bacfcd5bb9126c2"
 
   url "https://github.com/oronbz/pullfather/releases/download/v#{version}/Pullfather.zip"
   name "The Pullfather"
