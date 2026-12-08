@@ -6,19 +6,19 @@ cask "visor" do
     end
   end
 
-  version "0.14.1"
+  version "0.14.2"
 
   on_macos do
-    sha256 "63d92ef8672bc88d9c4d92c6501ffbd5e0a0add3bae8dc0780df998efff9ae1d"
+    sha256 "6e1b20af00eba15b472fbe12a247aecfad9adcb47a5db87921c4ebb0d3c30bb9"
     url "https://github.com/oronbz/visor/releases/download/v#{version}/visor_#{version}_darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "ca3ef355ab0ca9c5fb4be4bff2a9bc0fa942499f48da63cdf4d8266309640987"
+      sha256 "5d0f739427c1ac0e4a8c65fe176d2edccc7ce3163db66f9cf575939b21011927"
       url "https://github.com/oronbz/visor/releases/download/v#{version}/visor_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "758cb3ae79e344646c7287ad792ad96e7892b1f330206dac4da22070accf5f48"
+      sha256 "e8808cdf6c657627203cc0257bae621fd62cf35f57ca5207e34dd6264d22ade4"
       url "https://github.com/oronbz/visor/releases/download/v#{version}/visor_#{version}_linux_amd64.tar.gz"
     end
   end
